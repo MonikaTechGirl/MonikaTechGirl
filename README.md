@@ -1,21 +1,23 @@
 # Hi, I'm Monika 👋
 
-I'm building practical IT and cybersecurity skills through hands-on learning, troubleshooting simulations and my personal home lab.
+I'm looking for my first **IT Support / Help Desk** role. In my home lab, I troubleshoot Windows laptops and run Debian on an Acer I upgraded myself. I also practise handling support tickets and investigating security logs.
 
-My current goal is an entry-level IT Support / Help Desk role, while developing foundations in defensive cybersecurity and security operations.
+[Explore my IT and cybersecurity portfolio](https://github.com/MonikaTechGirl/cybersecurity-portfolio)
 
-## Selected projects
-- [Real-World Phishing Investigation & Threat Correlation](https://github.com/MonikaTechGirl/cybersecurity-portfolio/tree/main/projects/real-world-phishing-investigation) — six real emails, authentication, IP reputation and historical URL analysis.
-- [HP ProBook Diagnostics](https://github.com/MonikaTechGirl/cybersecurity-portfolio/tree/main/projects/home-it-lab/hp-probook-diagnostics) — hardware inspection and successful post-reassembly boot; diagnostics ongoing.
-- [IT Support and Networking](https://github.com/MonikaTechGirl/cybersecurity-portfolio#it-support-and-networking) — simulated Windows, DHCP, Wi-Fi and Active Directory troubleshooting.
-- [Linux Fundamentals](https://github.com/MonikaTechGirl/cybersecurity-portfolio/tree/main/projects/linux-fundamentals) — completed training module, 40/40 exercises.
+## Home lab
 
-## Currently learning
-Windows troubleshooting · TCP/IP and DNS · Active Directory · Linux · Email security · OSINT · Security log analysis
+- **[Acer Aspire 5732Z · SSD upgrade and Debian 13](https://github.com/MonikaTechGirl/cybersecurity-portfolio/blob/main/projects/home-it-lab/acer-aspire-5732z/README.md)** — I replaced the hard drive, installed Debian, verified the SSD self-test, tested Wi-Fi and DNS, and configured UFW. Setup is complete.
+- **[HP ProBook 4510s · Windows diagnostics](https://github.com/MonikaTechGirl/cybersecurity-portfolio/blob/main/projects/home-it-lab/hp-probook-diagnostics/README.md)** — I reassembled the laptop and verified Windows startup, memory detection and all four USB ports. I completed the diagnostics and documented the remaining faults.
 
-## Longer-term interests
-Cloud security, governance, risk and compliance (GRC), and AI governance.
+## Support and security projects
 
-[Explore my portfolio](https://github.com/MonikaTechGirl/cybersecurity-portfolio)
+- [Help desk simulations](https://github.com/MonikaTechGirl/cybersecurity-portfolio#it-support-and-networking) — I worked through Windows, DHCP, Wi-Fi and Active Directory tickets. In one case, the simulated requester confirmed connectivity after I configured a hidden Wi-Fi network.
+- [Linux log analysis](https://github.com/MonikaTechGirl/cybersecurity-portfolio/blob/main/projects/linux-log-analysis/README.md) — I found 718 lines matching `Failed password` in a training log and explained what evidence I would need to distinguish login mistakes from an attack.
+- [Phishing investigation](https://github.com/MonikaTechGirl/cybersecurity-portfolio/blob/main/projects/real-world-phishing-investigation/README.md) — I compared authentication results, IP reputation and historical URL reports across six real emails.
+- [Passive malware triage](https://github.com/MonikaTechGirl/cybersecurity-portfolio/blob/main/projects/passive-malware-triage/README.md) — I reviewed hash-based reports and documented which conclusions the evidence supported.
 
-All work is labelled by its actual environment and verification status. I value evidence, privacy and continuous learning.
+## What I'm learning
+
+I completed [40 Linux fundamentals exercises](https://github.com/MonikaTechGirl/cybersecurity-portfolio/blob/main/projects/linux-fundamentals/README.md). I'm now practising Windows troubleshooting, networking, Linux administration and log analysis, alongside SQL and Python.
+
+My longer-term interests include defensive security, cloud security, governance, risk and compliance (GRC), and AI governance.
