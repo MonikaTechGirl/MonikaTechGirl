@@ -11,6 +11,7 @@ I'm looking for my first **IT Support / Help Desk** role. In my home lab, I trou
 
 ## Support and security projects
 
+- [Cisco Packet Tracer | Create a Simple Network](https://github.com/MonikaTechGirl/cybersecurity-portfolio/blob/main/projects/networking/cisco-packet-tracer/README.md) — I built and checked a small wired and wireless network in a guided simulation. Practical: 4/4; course final: passed.
 - [Help desk simulations](https://github.com/MonikaTechGirl/cybersecurity-portfolio#it-support-and-networking) — I worked through Windows, DHCP, Wi-Fi and Active Directory tickets. In one case, the simulated requester confirmed connectivity after I configured a hidden Wi-Fi network.
 - [Linux log analysis](https://github.com/MonikaTechGirl/cybersecurity-portfolio/blob/main/projects/linux-log-analysis/README.md) — I found 718 lines matching `Failed password` in a training log and explained what evidence I would need to distinguish login mistakes from an attack.
 - [Phishing investigation](https://github.com/MonikaTechGirl/cybersecurity-portfolio/blob/main/projects/real-world-phishing-investigation/README.md) — I compared authentication results, IP reputation and historical URL reports across six real emails.
